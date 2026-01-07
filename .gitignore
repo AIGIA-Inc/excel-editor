@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# API Keys
+*API*.txt
+*キー*.txt
+
+# Data
+*.xlsx
+*.xls
+
+# OS
+.DS_Store
